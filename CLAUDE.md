@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 RVU SGPA Calculator — a client-side React web app for RV University B.Tech students. Calculates SGPA from CIE + final exam marks, supports a reverse calculator (target GPA → minimum marks needed), and persists data in `localStorage`. No backend; no API calls.
 
-Full requirements are in `RVU_SGPA_Calculator_Spec.md`.
+Full requirements are in `docs/spec.md`.
 
 ## Commands
 
